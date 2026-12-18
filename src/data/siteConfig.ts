@@ -2,13 +2,12 @@ export const siteConfig = {
   brandName: 'Kaline Marçal',
   subtitle: 'Neuropsicopedagoga Clínica • Aplicadora ABA',
   tagline: 'A ciência do aprender com a leveza da infância.',
-  // Atualize abaixo com os dados reais da Kaline quando tiver
-  whatsappNumber: '5500999999999',
-  whatsappDisplay: '(00) 99999-9999',
-  email: 'contato@kalinemarcal.com.br',
-  instagram: '@kalinemarcal.neuro',
-  location: 'Atendimento Clínico & Orientações a Famílias',
-  schedule: 'Segunda a Sexta • 08h às 18h',
+  whatsappNumber: '557999285470',
+  whatsappDisplay: '(79) 9928-5470',
+  instagram: '@neuropsikalinemarcal',
+  instagramUrl: 'https://www.instagram.com/neuropsikalinemarcal/',
+  location: 'Tobias Barreto - SE e região • Atendimento Presencial e Online',
+  schedule: 'Segunda a Sexta • Com horário agendado',
   registration: 'Neuropsicopedagoga Clínica • Aplicadora ABA',
 };
 

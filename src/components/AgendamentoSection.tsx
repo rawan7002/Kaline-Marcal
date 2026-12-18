@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { MessageCircle, MapPin, Clock, Sparkles, X } from 'lucide-react';
+import { MessageCircle, MapPin, Clock, Sparkles, X, Instagram } from 'lucide-react';
 import { siteConfig } from '../data/siteConfig';
 
 interface AgendamentoSectionProps {
@@ -8,7 +8,7 @@ interface AgendamentoSectionProps {
 }
 
 const ageOptions = ['Primeira Infância (2–5 anos)', 'Infantil (6–11 anos)', 'Orientação à Família / Escola'];
-const modeOptions = ['Atendimento Clínico', 'Orientação a Famílias', 'Ainda estou em dúvida'];
+const modeOptions = ['Presencial (Tobias Barreto - SE)', 'Online', 'Ainda estou em dúvida'];
 const goalOptions = [
   'Avaliação Neuropsicopedagógica',
   'Intervenção Clínica / Aplicação ABA',
@@ -75,6 +75,15 @@ export function AgendamentoSection({ selectedSigns, onClearSigns }: AgendamentoS
                 <MessageCircle className="mt-0.5 h-4 w-4 shrink-0 text-honey" />
                 <span>WhatsApp: {siteConfig.whatsappDisplay}</span>
               </div>
+              <a
+                href={siteConfig.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-start gap-3 transition-colors hover:text-white"
+              >
+                <Instagram className="mt-0.5 h-4 w-4 shrink-0 text-honey" />
+                <span>{siteConfig.instagram}</span>
+              </a>
             </div>
           </div>
 

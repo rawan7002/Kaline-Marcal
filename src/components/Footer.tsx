@@ -1,8 +1,11 @@
-import { Instagram, Mail, MessageCircle } from 'lucide-react';
+import { Instagram, MapPin, MessageCircle } from 'lucide-react';
 import { siteConfig } from '../data/siteConfig';
 
 export function Footer() {
   const year = new Date().getFullYear();
+  const quickWhatsappUrl = `https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(
+    'Olá, Kaline! Vim pelo seu site e gostaria de mais informações sobre o atendimento.',
+  )}`;
 
   return (
     <footer className="border-t border-sand-border bg-sage-dark text-sage-soft">
@@ -24,15 +27,26 @@ export function Footer() {
 
           <div className="flex flex-wrap items-center gap-5 text-sm">
             <a
-              href={`mailto:${siteConfig.email}`}
+              href={quickWhatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2 transition-colors hover:text-white"
             >
-              <Mail className="h-4 w-4 text-honey" />
-              {siteConfig.email}
+              <MessageCircle className="h-4 w-4 text-honey" />
+              {siteConfig.whatsappDisplay}
             </a>
-            <span className="inline-flex items-center gap-2">
+            <a
+              href={siteConfig.instagramUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 transition-colors hover:text-white"
+            >
               <Instagram className="h-4 w-4 text-honey" />
               {siteConfig.instagram}
+            </a>
+            <span className="inline-flex items-center gap-2">
+              <MapPin className="h-4 w-4 text-honey" />
+              Tobias Barreto - SE & Online
             </span>
           </div>
         </div>
