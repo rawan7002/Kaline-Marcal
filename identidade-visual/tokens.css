@@ -1,0 +1,64 @@
+/* ==========================================================================
+   Kaline Marçal — Neuropsicopedagogia
+   Design Tokens — Identidade Visual "Lúdico Sofisticado"
+   ========================================================================== */
+
+:root {
+  /* Paleta Principal */
+  --color-linen: #FAF7F2;          /* Fundo principal — calma, papel editorial */
+  --color-sand: #F1EAE0;           /* Superfícies secundárias e cards suaves */
+  --color-sand-border: #E4D9C8;    /* Bordas sutis e divisores orgânicos */
+
+  /* Cores de Marca */
+  --color-sage: #4A6B5D;           /* Primária — confiança, ciência, crescimento */
+  --color-sage-dark: #365146;      /* Hover / estados ativos da primária */
+  --color-sage-soft: #D8E4DC;      /* Badges, highlights e fundos delicados */
+
+  --color-terracotta: #C86D51;     /* Acento quente / CTA — acolhimento e afeto */
+  --color-terracotta-dark: #A9553B;/* Hover do CTA */
+  --color-terracotta-soft: #F4DFD7;/* Fundo suave de destaque afetivo */
+
+  /* Acentos Lúdicos */
+  --color-honey: #DFB05C;          /* Energia criativa, curiosidade, pontos de luz */
+  --color-honey-soft: #F8EED8;     /* Destaque suave */
+  --color-mist: #8FA6B2;           /* Serenidade cognitiva e equilíbrio */
+  --color-mist-soft: #E3ECEF;      /* Fundo suave complementar */
+
+  /* Tipografia / Neutros */
+  --color-ink: #2A2B2A;            /* Texto principal (grafite quente, sem preto duro) */
+  --color-ink-muted: #5F625E;      /* Texto secundário */
+  --color-ink-subtle: #8C8E89;     /* Legendas e metadados */
+  --color-white: #FFFFFF;
+
+  /* Tipografia */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-hand: 'Caveat', cursive;
+
+  /* Escala Tipográfica */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-lg: 1.125rem;     /* 18px */
+  --text-xl: 1.375rem;     /* 22px */
+  --text-2xl: 1.75rem;     /* 28px */
+  --text-3xl: 2.375rem;    /* 38px */
+  --text-4xl: 3.25rem;     /* 52px */
+
+  /* Bordas Orgânicas */
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-xl: 40px;
+  --radius-pill: 9999px;
+
+  /* Sombras Quentes & Suaves */
+  --shadow-soft: 0 10px 30px -12px rgba(74, 107, 93, 0.12);
+  --shadow-card: 0 18px 44px -18px rgba(42, 43, 42, 0.09);
+  --shadow-cta: 0 12px 28px -8px rgba(200, 109, 81, 0.35);
+
+  /* Transições */
+  --ease-organic: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 220ms;
+  --duration-base: 380ms;
+}
