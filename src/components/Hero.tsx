@@ -74,15 +74,15 @@ export function Hero() {
           </div>
         </div>
 
-        {/* Ilustração Editorial */}
+        {/* Retrato Editorial da Kaline */}
         <div className="relative lg:col-span-6">
-          <div className="relative mx-auto max-w-xl">
+          <div className="relative mx-auto max-w-lg">
             {/* Moldura orgânica suave */}
             <div className="overflow-hidden rounded-[2.25rem] border border-sand-border bg-white p-3 shadow-[var(--shadow-card)] sm:p-4">
               <img
-                src="/assets/hero-ilustracao.jpg"
-                alt="Ilustração editorial lúdica sofisticada: livro aberto, blocos de madeira montessorianos, folhas botânicas e constelações cognitivas"
-                className="aspect-[4/3] w-full rounded-[1.6rem] object-cover"
+                src="/assets/kaline-retrato.jpg"
+                alt="Kaline Marçal — Neuropsicopedagoga Clínica e Aplicadora ABA"
+                className="aspect-[4/4.3] w-full rounded-[1.6rem] object-cover object-top"
               />
             </div>
 

@@ -23,15 +23,15 @@ export function SobreSection() {
   return (
     <section id="sobre" className="py-20 sm:py-24">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-12">
-        {/* Retrato Real da Kaline */}
+        {/* Ilustração Editorial na seção Sobre */}
         <div className="lg:col-span-5">
           <div className="relative mx-auto max-w-md">
             <div className="overflow-hidden rounded-[2.5rem] border border-sand-border bg-white p-3.5 shadow-[var(--shadow-card)]">
               <div className="overflow-hidden rounded-[1.85rem]">
                 <img
-                  src="/assets/kaline-retrato.jpg"
-                  alt={`${siteConfig.brandName} — Neuropsicopedagoga Clínica e Aplicadora ABA`}
-                  className="aspect-[4/4.6] w-full object-cover object-top"
+                  src="/assets/hero-ilustracao.jpg"
+                  alt="Universo lúdico sofisticado da aprendizagem: livro aberto, blocos montessorianos de madeira e constelações cognitivas"
+                  className="aspect-[4/3.5] w-full object-cover"
                 />
               </div>
               <div className="flex items-center justify-between gap-2 px-3 pb-1 pt-3.5">
